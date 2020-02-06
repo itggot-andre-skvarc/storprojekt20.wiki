@@ -7,4 +7,4 @@ Började brainstorma och kom fram till vilken idé jag skulle göra, det ska bli
 Jag har inte kommit fram till någon layout än men, har börjat på lite kod med logg in. Ska sedan ansluta en data bas till det hela. Nästa gång ska jag fortsätta på kodandet och eventuellt fixa så jag kan lägga in några bil modeller.
 
 ## 20/02/06
-Jag har gjort ett diagram på hemsidan, för hade inte gjort det inte. Koden måste jag koppla ihop till min databas. Men jag har fixat att man kan göra en logg in men inte mer än så. 
+Jag har gjort ett diagram på hemsidan, för hade inte gjort det inte. Koden måste jag koppla ihop till min databas. Men jag har fixat att man kan göra en logg in men inte mer än så. Nästa gång ska jag koda mer och få igång databasen, förhoppningsvis felfritt. 
