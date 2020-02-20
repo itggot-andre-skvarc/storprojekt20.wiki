@@ -8,3 +8,7 @@ Jag har inte kommit fram till någon layout än men, har börjat på lite kod me
 
 ## 20/02/06
 Jag har gjort ett diagram på hemsidan, för hade inte gjort det inte. Koden måste jag koppla ihop till min databas. Men jag har fixat att man kan göra en logg in men inte mer än så. Nästa gång ska jag koda mer och få igång databasen, förhoppningsvis felfritt. 
+
+## 20/02/20
+Jag har kommit igång med kodandet men är osäker på hur jag ska fortsätta, måste mata in data i db och få allt att lira. Hur jag ska göra detta dock vet jag ej... Måste ta hjälp av Emil nästa gång. Så jag kommer igång ordentligt och får gjort det på rätt sätt. 
+
