@@ -12,3 +12,5 @@ Jag har gjort ett diagram på hemsidan, för hade inte gjort det inte. Koden må
 ## 20/02/20
 Jag har kommit igång med kodandet men är osäker på hur jag ska fortsätta, måste mata in data i db och få allt att lira. Hur jag ska göra detta dock vet jag ej... Måste ta hjälp av Emil nästa gång. Så jag kommer igång ordentligt och får gjort det på rätt sätt. 
 
+## 20/03/05
+
