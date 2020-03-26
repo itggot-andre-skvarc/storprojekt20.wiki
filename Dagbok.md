@@ -14,4 +14,15 @@ Idag har det inte gått så bra, då emil inte varit här och jag inte kunnat f�
 Jag har kommit igång med kodandet men är osäker på hur jag ska fortsätta, måste mata in data i db och få allt att lira. Hur jag ska göra detta dock vet jag ej... Måste ta hjälp av Emil nästa gång. Så jag kommer igång ordentligt och får gjort det på rätt sätt. 
 
 ## 20/03/05
+Sjuk
+
+
+## 20/03/19
+
+Väntat på mitt induviduella samtal, för jag kört kraftigt fast och tappat motivation. Försökt vända mig till gruppen. Men ingen där kunnat hjälpa mig, för dom är upptagna med sitt eget arbete. 
+
+## 20/03/26
+
+Börjat leta runt på egenhand kollat gamla powerpoints och hemsidor men inte inte riktigt förstått hur man ska göra utefrån det. Det har blivit allt svårare för jag har glömt av hur jag ska gå vidare. 
+
 
