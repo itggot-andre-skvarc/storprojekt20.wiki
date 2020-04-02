@@ -26,3 +26,8 @@ Väntat på mitt induviduella samtal, för jag kört kraftigt fast och tappat mo
 Börjat leta runt på egenhand kollat gamla powerpoints och hemsidor men inte inte riktigt förstått hur man ska göra utefrån det. Det har blivit allt svårare för jag har glömt av hur jag ska gå vidare. 
 
 
+## 20/04/02
+
+Jag har fått hjälp av Emil och fått börja koda på ett grundprojekt istället! Det jag gjort är då att jag har kollat igenom sidans uppbyggnad med koden, och sedan själv därefter anpassa sidan. Det jag gjort än sålänge är att jag bytt namn på vissa saker så jag enklare kan visualisera hur jag själv ska ha det. Nästa gång ska jag göra gets routes! 
+
+
