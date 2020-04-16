@@ -30,4 +30,9 @@ Börjat leta runt på egenhand kollat gamla powerpoints och hemsidor men inte in
 
 Jag har fått hjälp av Emil och fått börja koda på ett grundprojekt istället! Det jag gjort är då att jag har kollat igenom sidans uppbyggnad med koden, och sedan själv därefter anpassa sidan. Det jag gjort än sålänge är att jag bytt namn på vissa saker så jag enklare kan visualisera hur jag själv ska ha det. Nästa gång ska jag göra gets routes! 
 
+## 20/04/16
+
+Jag har börjat komma in i kodandet men håller på med ett get route till min dokumentation som inte funkar, nästa gång ska jag lösa det!
+
+
 
